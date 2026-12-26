@@ -53,7 +53,7 @@ jobs:
           python3 scripts/test-fox-geese-tournament.py
           python3 scripts/generate-heptalpha-board.py --check
           python3 scripts/generate-pentalpha-crossed-circle-board.py --check
-          desktop-file-validate four-in-a-row/data/*.desktop tic-tac-toe/data/*.desktop pentalpha/data/*.desktop heptalpha/data/*.desktop peg-solitaire/data/*.desktop pentalpha-crossed-circle/data/*.desktop reversi/data/*.desktop hex/data/*.desktop tavli/data/*.desktop sokoban/data/*.desktop go/data/*.desktop pentago/data/*.desktop gomoku/data/*.desktop royal-game-of-ur/data/*.desktop senet/data/*.desktop ludus-coriovalli/data/*.desktop nine-mens-morris/data/*.desktop alquerque/data/*.desktop checkers/data/*.desktop fox-and-geese/data/*.desktop
+          desktop-file-validate four-in-a-row/data/*.desktop tic-tac-toe/data/*.desktop pentalpha/data/*.desktop heptalpha/data/*.desktop peg-solitaire/data/*.desktop pentalpha-crossed-circle/data/*.desktop reversi/data/*.desktop hex/data/*.desktop tavli/data/*.desktop sokoban/data/*.desktop twisty-cube/data/*.desktop go/data/*.desktop pentago/data/*.desktop gomoku/data/*.desktop royal-game-of-ur/data/*.desktop senet/data/*.desktop ludus-coriovalli/data/*.desktop nine-mens-morris/data/*.desktop alquerque/data/*.desktop checkers/data/*.desktop fox-and-geese/data/*.desktop
       - name: GUI tests and actual application screenshots
         run: |
           xvfb-run -a dbus-run-session -- make test-ui MESON_ARGS=-Dwerror=true

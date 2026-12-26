@@ -1,9 +1,9 @@
 .DEFAULT_GOAL := all
 
-GAMES := tic-tac-toe four-in-a-row pentalpha heptalpha peg-solitaire pentalpha-crossed-circle reversi hex tavli sokoban go pentago gomoku royal-game-of-ur senet ludus-coriovalli nine-mens-morris alquerque checkers fox-and-geese
+GAMES := tic-tac-toe four-in-a-row pentalpha heptalpha peg-solitaire pentalpha-crossed-circle reversi hex tavli sokoban twisty-cube go pentago gomoku royal-game-of-ur senet ludus-coriovalli nine-mens-morris alquerque checkers fox-and-geese
 ifdef GAME
 ifeq ($(filter $(GAME),$(GAMES)),)
-$(error GAME must be tic-tac-toe, four-in-a-row, pentalpha, heptalpha, peg-solitaire, pentalpha-crossed-circle, reversi, hex, tavli, sokoban, go, pentago, gomoku, royal-game-of-ur, senet, ludus-coriovalli, nine-mens-morris, alquerque, checkers, or fox-and-geese)
+$(error GAME must be tic-tac-toe, four-in-a-row, pentalpha, heptalpha, peg-solitaire, pentalpha-crossed-circle, reversi, hex, tavli, sokoban, twisty-cube, go, pentago, gomoku, royal-game-of-ur, senet, ludus-coriovalli, nine-mens-morris, alquerque, checkers, or fox-and-geese)
 endif
 SELECTED_GAMES := $(GAME)
 else
@@ -34,6 +34,7 @@ help:
 		'make GAME=hex run: launch Hex' \
 		'make GAME=tavli run: launch Tavli' \
 		'make GAME=sokoban run: launch Sokoban' \
+		'make GAME=twisty-cube run: launch Twisty Cube' \
 		'make GAME=go run: launch Go (go-game)' \
 		'make GAME=pentago run: launch Pentago' \
 		'make GAME=gomoku run: launch Go-Moku' \

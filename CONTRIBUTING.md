@@ -47,7 +47,7 @@ GDK_BACKEND=x11 GSK_RENDERER=cairo GTK_A11Y=none xvfb-run -a dbus-run-session --
 
 Ollama protocol tests use a mock service; no model download is required. Local
 HTTP tests may skip when socket creation is blocked. Check the test log for
-skips before claiming full validation. CI runs all twenty apps and the GUI tests on
+skips before claiming full validation. CI runs all twenty-one apps and the GUI tests on
 Ubuntu with a virtual display.
 
 ## Games and algorithms

@@ -5,7 +5,7 @@ playing games. We may add more games and algorithms soon. Contributions are
 welcome—feel free to contribute new games, algorithms, experiments, or improvements.
 English is the primary language for project documentation and contributions.
 
-The repository currently contains twenty independent GNOME applications written
+The repository currently contains twenty-one independent GNOME applications written
 in C with GTK 4 and libadwaita, licensed under GPL-3.0-or-later:
 
 - [Tic-Tac-Toe](tic-tac-toe/README.md): a 3×3 board, mouse and numeric keypad controls.
@@ -15,6 +15,7 @@ in C with GTK 4 and libadwaita, licensed under GPL-3.0-or-later:
 - [AI Games: Peg Solitaire](peg-solitaire/README.md): English and triangular boards, animated jumps, Backtracking, A*, and Ollama.
 - [AI Games: Pentalfa Cruzado Circulado](pentalpha-crossed-circle/README.md): 36-point placement puzzle with a closed circle, curved animation, graph/forest/GF(2) controllers, and a separate symmetry-search variation. Its experimental target is 35; the proven optimum is 34.
 - [AI Games: Tavli](tavli/README.md): Portes, Plakoto, Fevga, Backgammon, and custom Running, with match play, Backgammon cube, Expectiminimax, stochastic MCTS, and pure Ollama.
+- [AI Games: Twisty Cube](twisty-cube/README.md): interactive 2×2×2 puzzle with Random, Heuristic, Optimal and Ollama controllers.
 - [AI Games: Sokoban](sokoban/README.md): eight original box-pushing levels, XSB import, minimum-push A*, Greedy Best-first, deadlock pruning, Random, and pure Ollama.
 - [AI Games: Go](go/README.md): 9×9, Chinese-style area scoring, positional superko, captures, configurable komi, Heuristic, MCTS, and pure Ollama.
 - [AI Games: Hex](hex/README.md): connection game on 3×3, 5×5, or 7×7 boards, optional opening swap, connection heuristic, Minimax, MCTS, and pure Ollama.
@@ -154,7 +155,7 @@ addition to GTK and libadwaita. `make test-ollama` tests the clients;
 libraries. See each game's README for configuration, error handling, and
 history details.
 
-All twenty games also offer an optional **Reasoning harness** (off by default):
+Twenty games (excluding Twisty Cube) also offer an optional **Reasoning harness** (off by default):
 the selected model proposes a decision, then independently reviews it against the
 original position. This remains pure Ollama play and is mutually exclusive with
 tactical assistance. The messages window labels both stages. See the

@@ -1,0 +1,9 @@
+[Desktop Entry]
+Type=Application
+Name=AI Games: Twisty Cube
+Comment=Compare cube solving algorithms
+Exec=twisty-cube
+Icon=io.github.aigames.TwistyCube
+Terminal=false
+Categories=Game;LogicGame;
+StartupNotify=true
